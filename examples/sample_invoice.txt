@@ -1,0 +1,19 @@
+INVOICE
+Invoice Number: INV-1042
+Issue Date: March 12, 2026
+Due Date: 2026-04-11
+Bill To: Northwind Analytics Ltd
+Email: ap@northwind.test
+Phone: +1-415-555-0199
+
+Description                  Qty     Unit Price     Amount
+Document intelligence seats   12     $1,200.00      $14,400.00
+Priority support               1     $2,000.00       $2,000.00
+
+Subtotal                                         $16,400.00
+VAT 20%                                           $3,280.00
+Amount Due                                       $19,680.00
+
+Please pay USD 19,680.00 via https://pay.northwind.test/inv-1042
+Remit to billing@acme-intelligence.test
+Thank you for your business.
